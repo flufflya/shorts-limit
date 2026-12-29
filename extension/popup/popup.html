@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <h1 data-i18n="popupToday"></h1>
+    <dl>
+      <div><dt data-i18n="popupShorts"></dt><dd id="count"></dd></div>
+      <div><dt data-i18n="popupMinutes"></dt><dd id="minutes"></dd></div>
+      <div><dt data-i18n="popupTurnedBack"></dt><dd id="turnedBack"></dd></div>
+    </dl>
+    <form id="form">
+      <h2 data-i18n="popupLimits"></h2>
+      <div class="row">
+        <label><input type="checkbox" id="maxCountOn" /> <span data-i18n="popupShorts"></span></label>
+        <input type="number" id="maxCount" required />
+      </div>
+      <div class="row">
+        <label><input type="checkbox" id="maxMinutesOn" /> <span data-i18n="popupMinutes"></span></label>
+        <input type="number" id="maxMinutes" required />
+      </div>
+      <div class="row">
+        <label for="delaySeconds" data-i18n="popupDelay"></label>
+        <input type="number" id="delaySeconds" required />
+      </div>
+      <button data-i18n="popupSave"></button>
+    </form>
+    <p id="note" role="status"></p>
+  </body>
+</html>

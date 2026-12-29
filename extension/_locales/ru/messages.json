@@ -1,0 +1,86 @@
+{
+  "extName": {
+    "message": "Лимит шортсов: дневной лимит для YouTube Shorts"
+  },
+  "extDescription": {
+    "message": "Дневной лимит на YouTube Shorts. Когда он кончился, перед каждым следующим шортсом появляется предупреждение."
+  },
+  "warnTitle": {
+    "message": "На сегодня шортсов хватит"
+  },
+  "warnCount": {
+    "message": "Просмотрено сегодня: $ARG1$. Твой лимит: $ARG2$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "warnTime": {
+    "message": "Минут в шортсах сегодня: $ARG1$. Твой лимит: $ARG2$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "warnLeave": {
+    "message": "Уйти из шортсов"
+  },
+  "warnStay": {
+    "message": "Всё равно посмотреть этот"
+  },
+  "popupToday": {
+    "message": "Сегодня"
+  },
+  "popupLimits": {
+    "message": "Лимиты на день"
+  },
+  "popupShorts": {
+    "message": "Шортсы"
+  },
+  "popupMinutes": {
+    "message": "Минуты"
+  },
+  "popupTurnedBack": {
+    "message": "Сколько раз ушёл"
+  },
+  "popupOutOf": {
+    "message": "$ARG1$ из $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupDelay": {
+    "message": "Секунд до кнопки «посмотреть»"
+  },
+  "popupSave": {
+    "message": "Сохранить"
+  },
+  "noteFirst": {
+    "message": "Первые настройки сработают сразу. Потом ослабить лимит можно будет только со следующего дня."
+  },
+  "noteRule": {
+    "message": "Строже: сразу. Мягче: со следующего дня, с 4:00."
+  },
+  "notePending": {
+    "message": "Сохранено. Послабление начнёт действовать со следующего дня, с 4:00."
+  },
+  "noteSaved": {
+    "message": "Сохранено, уже действует."
+  },
+  "noteError": {
+    "message": "Не получилось загрузить или сохранить. Закрой окно и попробуй ещё раз."
+  }
+}

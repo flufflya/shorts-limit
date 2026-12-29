@@ -1,0 +1,86 @@
+{
+  "extName": {
+    "message": "Shorts Limit: daily limit for YouTube Shorts"
+  },
+  "extDescription": {
+    "message": "Set a daily limit for YouTube Shorts. Once it is used up, a warning appears before every next short."
+  },
+  "warnTitle": {
+    "message": "That's your Shorts limit for today"
+  },
+  "warnCount": {
+    "message": "Watched today: $ARG1$. Your limit: $ARG2$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "warnTime": {
+    "message": "Minutes spent on Shorts today: $ARG1$. Your limit: $ARG2$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "warnLeave": {
+    "message": "Leave Shorts"
+  },
+  "warnStay": {
+    "message": "Watch this one anyway"
+  },
+  "popupToday": {
+    "message": "Today"
+  },
+  "popupLimits": {
+    "message": "Daily limits"
+  },
+  "popupShorts": {
+    "message": "Shorts"
+  },
+  "popupMinutes": {
+    "message": "Minutes"
+  },
+  "popupTurnedBack": {
+    "message": "Times you left"
+  },
+  "popupOutOf": {
+    "message": "$ARG1$ of $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupDelay": {
+    "message": "Seconds before you can continue"
+  },
+  "popupSave": {
+    "message": "Save"
+  },
+  "noteFirst": {
+    "message": "Your first settings apply right away. After that, a looser limit starts the next day."
+  },
+  "noteRule": {
+    "message": "A stricter limit applies right away, a looser one from 4:00 the next day."
+  },
+  "notePending": {
+    "message": "Saved. The looser part starts the next day at 4:00."
+  },
+  "noteSaved": {
+    "message": "Saved, already in effect."
+  },
+  "noteError": {
+    "message": "Could not save or load. Close this window and try again."
+  }
+}
