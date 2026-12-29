@@ -10,12 +10,16 @@ nothing leaves the browser.
 
 At first only YouTube is on. Click the extension's icon to choose the sites and their limits.
 
-## Install by hand
-0. Download `shorts-limit-<version>.zip` from the Releases page and unpack it, or clone this repository.
-1. Open `opera://extensions` (Chrome: `chrome://extensions`, Edge: `edge://extensions`).
-2. Turn on Developer mode.
-3. Press "Load unpacked" and choose the unpacked folder (in a clone: `extension`).
-4. Reload the tabs of these sites that were already open.
+## Install
+**[Download shorts-limit.zip](https://github.com/flufflya/shorts-limit/releases/latest/download/shorts-limit.zip)**
+
+1. Right-click the zip, "Extract all". Keep the folder where it will stay: the browser runs the extension from it.
+2. Open `opera://extensions` (Chrome: `chrome://extensions`, Edge: `edge://extensions`) and turn on Developer mode.
+3. Press "Load unpacked" and choose the `shorts-limit` folder, the one with `manifest.json` right inside.
+4. Reload the tabs of YouTube, Instagram and TikTok that were already open.
+
+"Manifest file is missing" means that a folder above or below the right one was chosen. In a clone of this repository the
+right folder is `extension`.
 
 It does not update itself: for a new version replace the folder and press the reload arrow on the extension's card.
 
