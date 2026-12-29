@@ -82,5 +82,8 @@
   },
   "noteError": {
     "message": "Could not save or load. Close this window and try again."
+  },
+  "popupDonate": {
+    "message": "Support the author"
   }
 }

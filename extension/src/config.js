@@ -19,3 +19,6 @@ export const DAY_START_HOUR = 4;
 
 /** The most one report from a page may add. Pages report every 5 s (REPORT_EVERY_S in content/main.js). */
 export const MAX_REPORT_SECONDS = 15;
+
+/** Voluntary donations; nothing in the extension depends on them. The README and store texts carry the same link. */
+export const DONATE_URL = "https://www.donationalerts.com/r/flufflya_fox";

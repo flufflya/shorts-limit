@@ -2,11 +2,14 @@
   "name": "shorts-limit",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "test": "node --test \"tests/unit/*.test.js\"",
     "test:e2e": "node --test \"tests/e2e/*.test.js\"",
-    "icons": "node tools/make_icons.js"
+    "icons": "node tools/make_icons.js",
+    "screenshots": "node tools/make_screenshots.js",
+    "pack": "node tools/pack.js"
   },
   "devDependencies": {
     "playwright": "1.64.0"

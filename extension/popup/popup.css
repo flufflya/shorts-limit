@@ -11,3 +11,4 @@ input[type="number"] { width: 72px; padding: 6px 8px; box-sizing: border-box; bo
 button { width: 100%; margin-top: 10px; padding: 10px; border: 0; border-radius: 10px; font: inherit; font-weight: 600;
   background: light-dark(#17181c, #f4f4f5); color: light-dark(#fff, #17181c); cursor: pointer; }
 #note { margin: 12px 0 0; color: var(--muted); }
+#donate { display: block; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); text-align: center; }

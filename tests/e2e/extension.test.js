@@ -3,6 +3,7 @@ import { after, before, beforeEach, test } from "node:test";
 import assert from "node:assert/strict";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
+import { DONATE_URL } from "../../extension/src/config.js";
 
 const EXTENSION = fileURLToPath(new URL("../../extension", import.meta.url));
 const FAKE_YOUTUBE = `<!doctype html><title>fake</title><canvas></canvas><video muted autoplay></video><script>
@@ -140,4 +141,13 @@ test("in the popup a raise waits for tomorrow", async () => {
   assert.match(await save({ maxCount: 50 }), /next day/);
   assert.equal((await state()).settings.maxCount, 5);
   assert.equal((await state()).pending.changes.maxCount, 50);
+});
+
+test("the popup links to the donation page in a new tab", async () => {
+  const popup = await context.newPage();
+  await popup.goto(`chrome-extension://${new URL(worker.url()).host}/popup/popup.html`);
+  const link = popup.getByRole("link", { name: "Support the author" });
+  assert.equal(await link.getAttribute("href"), DONATE_URL);
+  assert.equal(await link.getAttribute("target"), "_blank");
+  await popup.close();
 });

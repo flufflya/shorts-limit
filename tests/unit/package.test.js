@@ -2,6 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
+import { DONATE_URL } from "../../extension/src/config.js";
 import "../../extension/src/content/page.js";
 
 const dir = new URL("../../extension/", import.meta.url);
@@ -33,4 +34,10 @@ test("only /shorts/<id> is a short", () => {
   const id = ShortsLimit.page.shortId;
   assert.equal(id("/shorts/aB-_123"), "aB-_123");
   for (const path of ["/", "/shorts", "/shorts/", "/watch", "/@name/shorts", "/feed/shorts/x"]) assert.equal(id(path), null);
+});
+
+test("the donation link is the same everywhere it is written", () => {
+  for (const file of ["README.md", "docs/store/listing.md"]) {
+    assert.ok(readFileSync(new URL(`../${file}`, dir), "utf8").includes(DONATE_URL), file);
+  }
 });

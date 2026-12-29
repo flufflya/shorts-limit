@@ -1,4 +1,4 @@
-import { SETTING_RANGES } from "../src/config.js";
+import { DONATE_URL, SETTING_RANGES } from "../src/config.js";
 
 const $ = (id) => document.getElementById(id);
 const t = (key, ...args) => chrome.i18n.getMessage(key, args.map(String));
@@ -51,6 +51,7 @@ const showError = () => ($("note").textContent = t("noteError"));
 
 document.documentElement.lang = chrome.i18n.getUILanguage();
 document.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = t(el.dataset.i18n)));
+$("donate").href = DONATE_URL;
 for (const key of LIMITS) {
   $(`${key}On`).addEventListener("change", (event) => {
     $(key).disabled = !event.target.checked;
