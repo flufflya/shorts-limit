@@ -1,4 +1,4 @@
-# Shorts Limit
+# Shorts, Reels & TikTok Limit
 
 [Русский](README.ru.md)
 

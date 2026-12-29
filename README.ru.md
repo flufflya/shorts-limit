@@ -1,4 +1,4 @@
-# Лимит шортсов
+# Лимит Shorts, Reels и TikTok
 
 [English](README.md)
 

@@ -1,6 +1,6 @@
 # Privacy
 
-Shorts Limit collects nothing and sends nothing. It has no server and no analytics.
+Shorts, Reels & TikTok Limit collects nothing and sends nothing. It has no server and no analytics.
 
 - **Stored in your browser only:** your settings and, for each site, today's number of videos and seconds, how many
   times you left, and the id of the last video, so that a reload does not count twice. The counters are cleared each day; removing the
@@ -11,7 +11,7 @@ Shorts Limit collects nothing and sends nothing. It has no server and no analyti
 
 # Приватность
 
-«Лимит шортсов» ничего не собирает и никуда не отправляет. Сервера и аналитики нет.
+«Лимит Shorts, Reels и TikTok» ничего не собирает и никуда не отправляет. Сервера и аналитики нет.
 
 - **Хранится только в твоём браузере:** настройки и для каждого сайта число видео и секунд за сегодня, сколько раз ты
   ушёл, и номер последнего видео, чтобы обновление страницы не считалось дважды. Счётчики обнуляются каждый день, а при удалении
