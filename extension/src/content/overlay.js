@@ -1,5 +1,5 @@
-// The warning over a short. A modal <dialog> sits above everything, even YouTube's full screen, and makes the
-// page behind it unreachable; the shadow root keeps YouTube's styles out.
+// The warning over a video. A modal <dialog> sits above everything, even a site's full screen, and makes the
+// page behind it unreachable; the shadow root keeps the site's styles out.
 globalThis.ShortsLimit = globalThis.ShortsLimit ?? {};
 
 ShortsLimit.Overlay = class {
@@ -18,6 +18,15 @@ ShortsLimit.Overlay = class {
   /** Keys that would scroll the feed behind the warning. Tab, Enter, Space and Escape keep working in it. */
   static FEED_KEYS = new Set(["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End"]);
 
+  /** Feeds also load the next videos; only the one on screen, the nearest to its middle, may play again. */
+  static onScreen(videos) {
+    const distance = (video) => {
+      const { top, bottom } = video.getBoundingClientRect();
+      return Math.abs((top + bottom - innerHeight) / 2);
+    };
+    return [...videos].filter((v) => v.isConnected).sort((a, b) => distance(a) - distance(b))[0];
+  }
+
   #host = null;
   #timer = null;
   #paused = new Set();
@@ -27,7 +36,7 @@ ShortsLimit.Overlay = class {
     for (const type of ["keydown", "keyup", "keypress", "wheel", "touchmove"]) {
       window.addEventListener(type, (event) => this.#guard(event), { capture: true, passive: false });
     }
-    // YouTube starts the video when it gets round to it, often after the warning appears.
+    // Sites start the video when they get round to it, often after the warning appears.
     document.addEventListener("play", (event) => this.isOpen && this.#pause(event.target), true);
   }
 
@@ -39,8 +48,9 @@ ShortsLimit.Overlay = class {
     this.close();
     this.#host = document.createElement("shorts-limit-warning");
     const root = this.#host.attachShadow({ mode: "open" });
-    const style = document.createElement("style");
-    style.textContent = ShortsLimit.Overlay.CSS;
+    const style = new CSSStyleSheet(); // a <style> element could be refused by a site's security policy
+    style.replaceSync(ShortsLimit.Overlay.CSS);
+    root.adoptedStyleSheets = [style];
     const dialog = document.createElement("dialog");
     dialog.setAttribute("aria-labelledby", "title");
     const add = (tag, className, content) => {
@@ -54,7 +64,7 @@ ShortsLimit.Overlay = class {
     add("p", "text", text);
     const leave = add("button", "leave", leaveLabel);
     const stay = add("button", "stay", stayLabel);
-    root.append(style, dialog);
+    root.append(dialog);
     document.documentElement.append(this.#host);
 
     leave.addEventListener("click", onLeave);
@@ -63,9 +73,9 @@ ShortsLimit.Overlay = class {
       onLeave();
     });
     stay.addEventListener("click", () => {
-      const videos = [...this.#paused];
+      const video = ShortsLimit.Overlay.onScreen(this.#paused);
       this.close();
-      for (const video of videos) if (video.isConnected) video.play().catch(() => {});
+      video?.play().catch(() => {});
       onStay();
     });
     this.#lock(stay, stayLabel, delaySeconds);

@@ -1,12 +1,27 @@
 {
   "extName": {
-    "message": "Лимит шортсов: дневной лимит для YouTube Shorts"
+    "message": "Лимит шортсов: лимиты на Shorts, Reels и TikTok"
   },
   "extDescription": {
-    "message": "Дневной лимит на YouTube Shorts. Когда он кончился, перед каждым следующим шортсом появляется предупреждение."
+    "message": "Свой дневной лимит на YouTube Shorts, Instagram Reels и TikTok. Когда он кончился, перед каждым видео появляется предупреждение."
   },
-  "warnTitle": {
+  "site_youtube": {
+    "message": "YouTube Shorts"
+  },
+  "site_instagram": {
+    "message": "Instagram Reels"
+  },
+  "site_tiktok": {
+    "message": "TikTok"
+  },
+  "warnTitle_youtube": {
     "message": "На сегодня шортсов хватит"
+  },
+  "warnTitle_instagram": {
+    "message": "На сегодня рилсов хватит"
+  },
+  "warnTitle_tiktok": {
+    "message": "На сегодня TikTok хватит"
   },
   "warnCount": {
     "message": "Просмотрено сегодня: $ARG1$. Твой лимит: $ARG2$.",
@@ -20,7 +35,7 @@
     }
   },
   "warnTime": {
-    "message": "Минут в шортсах сегодня: $ARG1$. Твой лимит: $ARG2$.",
+    "message": "Минут потрачено сегодня: $ARG1$. Твой лимит: $ARG2$.",
     "placeholders": {
       "arg1": {
         "content": "$1"
@@ -30,26 +45,37 @@
       }
     }
   },
-  "warnLeave": {
+  "warnLeave_youtube": {
     "message": "Уйти из шортсов"
   },
+  "warnLeave_instagram": {
+    "message": "Уйти из рилсов"
+  },
+  "warnLeave_tiktok": {
+    "message": "Уйти из TikTok"
+  },
   "warnStay": {
-    "message": "Всё равно посмотреть этот"
+    "message": "Всё равно посмотреть это видео"
   },
-  "popupToday": {
-    "message": "Сегодня"
-  },
-  "popupLimits": {
+  "popupTitle": {
     "message": "Лимиты на день"
   },
-  "popupShorts": {
-    "message": "Шортсы"
+  "popupVideos": {
+    "message": "Видео в день"
   },
   "popupMinutes": {
-    "message": "Минуты"
+    "message": "Минут в день"
   },
-  "popupTurnedBack": {
-    "message": "Сколько раз ушёл"
+  "popupToday": {
+    "message": "Сегодня: видео $ARG1$, минут $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
   },
   "popupOutOf": {
     "message": "$ARG1$ из $ARG2$",
@@ -68,6 +94,9 @@
   "popupSave": {
     "message": "Сохранить"
   },
+  "popupDonate": {
+    "message": "Поддержать автора"
+  },
   "noteFirst": {
     "message": "Первые настройки сработают сразу. Потом ослабить лимит можно будет только со следующего дня."
   },
@@ -82,8 +111,5 @@
   },
   "noteError": {
     "message": "Не получилось загрузить или сохранить. Закрой окно и попробуй ещё раз."
-  },
-  "popupDonate": {
-    "message": "Поддержать автора"
   }
 }

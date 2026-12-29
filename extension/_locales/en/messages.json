@@ -1,12 +1,27 @@
 {
   "extName": {
-    "message": "Shorts Limit: daily limit for YouTube Shorts"
+    "message": "Shorts Limit: daily limits for Shorts, Reels, TikTok"
   },
   "extDescription": {
-    "message": "Set a daily limit for YouTube Shorts. Once it is used up, a warning appears before every next short."
+    "message": "Your own daily limit for YouTube Shorts, Instagram Reels and TikTok. Once it is used up, a warning comes before every next video."
   },
-  "warnTitle": {
+  "site_youtube": {
+    "message": "YouTube Shorts"
+  },
+  "site_instagram": {
+    "message": "Instagram Reels"
+  },
+  "site_tiktok": {
+    "message": "TikTok"
+  },
+  "warnTitle_youtube": {
     "message": "That's your Shorts limit for today"
+  },
+  "warnTitle_instagram": {
+    "message": "That's your Reels limit for today"
+  },
+  "warnTitle_tiktok": {
+    "message": "That's your TikTok limit for today"
   },
   "warnCount": {
     "message": "Watched today: $ARG1$. Your limit: $ARG2$.",
@@ -20,7 +35,7 @@
     }
   },
   "warnTime": {
-    "message": "Minutes spent on Shorts today: $ARG1$. Your limit: $ARG2$.",
+    "message": "Minutes spent here today: $ARG1$. Your limit: $ARG2$.",
     "placeholders": {
       "arg1": {
         "content": "$1"
@@ -30,26 +45,37 @@
       }
     }
   },
-  "warnLeave": {
+  "warnLeave_youtube": {
     "message": "Leave Shorts"
+  },
+  "warnLeave_instagram": {
+    "message": "Leave Reels"
+  },
+  "warnLeave_tiktok": {
+    "message": "Leave TikTok"
   },
   "warnStay": {
     "message": "Watch this one anyway"
   },
-  "popupToday": {
-    "message": "Today"
-  },
-  "popupLimits": {
+  "popupTitle": {
     "message": "Daily limits"
   },
-  "popupShorts": {
-    "message": "Shorts"
+  "popupVideos": {
+    "message": "Videos a day"
   },
   "popupMinutes": {
-    "message": "Minutes"
+    "message": "Minutes a day"
   },
-  "popupTurnedBack": {
-    "message": "Times you left"
+  "popupToday": {
+    "message": "Today: $ARG1$ videos, $ARG2$ min",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
   },
   "popupOutOf": {
     "message": "$ARG1$ of $ARG2$",
@@ -68,6 +94,9 @@
   "popupSave": {
     "message": "Save"
   },
+  "popupDonate": {
+    "message": "Support the author"
+  },
   "noteFirst": {
     "message": "Your first settings apply right away. After that, a looser limit starts the next day."
   },
@@ -82,8 +111,5 @@
   },
   "noteError": {
     "message": "Could not save or load. Close this window and try again."
-  },
-  "popupDonate": {
-    "message": "Support the author"
   }
 }

@@ -6,22 +6,9 @@
     <script type="module" src="popup.js"></script>
   </head>
   <body>
-    <h1 data-i18n="popupToday"></h1>
-    <dl>
-      <div><dt data-i18n="popupShorts"></dt><dd id="count"></dd></div>
-      <div><dt data-i18n="popupMinutes"></dt><dd id="minutes"></dd></div>
-      <div><dt data-i18n="popupTurnedBack"></dt><dd id="turnedBack"></dd></div>
-    </dl>
     <form id="form">
-      <h2 data-i18n="popupLimits"></h2>
-      <div class="row">
-        <label><input type="checkbox" id="maxCountOn" /> <span data-i18n="popupShorts"></span></label>
-        <input type="number" id="maxCount" required />
-      </div>
-      <div class="row">
-        <label><input type="checkbox" id="maxMinutesOn" /> <span data-i18n="popupMinutes"></span></label>
-        <input type="number" id="maxMinutes" required />
-      </div>
+      <h1 data-i18n="popupTitle"></h1>
+      <div id="sites"></div>
       <div class="row">
         <label for="delaySeconds" data-i18n="popupDelay"></label>
         <input type="number" id="delaySeconds" required />
@@ -30,5 +17,22 @@
     </form>
     <p id="note" role="status"></p>
     <a id="donate" target="_blank" rel="noopener noreferrer" data-i18n="popupDonate"></a>
+
+    <template id="site">
+      <section>
+        <label class="site"><span class="name"></span><input type="checkbox" class="enabled" role="switch" /></label>
+        <p class="today"></p>
+        <div class="limits">
+          <div class="row">
+            <label><input type="checkbox" class="maxCountOn" /> <span data-i18n="popupVideos"></span></label>
+            <input type="number" class="maxCount" required />
+          </div>
+          <div class="row">
+            <label><input type="checkbox" class="maxMinutesOn" /> <span data-i18n="popupMinutes"></span></label>
+            <input type="number" class="maxMinutes" required />
+          </div>
+        </div>
+      </section>
+    </template>
   </body>
 </html>

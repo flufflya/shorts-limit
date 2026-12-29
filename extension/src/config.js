@@ -1,11 +1,15 @@
-// Every number the limit rules use. Chosen by us, not taken from YouTube.
+// Every number the limit rules use. Chosen by us, not taken from the sites.
 
-/** Settings of a fresh install, until the user saves their own. null = this limit is off. */
-export const DEFAULT_SETTINGS = Object.freeze({
-  maxCount: 10, // shorts a day
+/** The sites with a limit of their own, in the order the popup shows them. content/sites.js knows their pages. */
+export const SITES = Object.freeze(["youtube", "instagram", "tiktok"]);
+
+/** Settings of a fresh install, until the user saves their own. A limit of null is off. */
+export const DEFAULT_DELAY_SECONDS = 3; // how long "watch anyway" stays locked; an instant button gets clicked by habit
+export const DEFAULT_SITE = Object.freeze({
+  maxCount: 10, // videos a day
   maxMinutes: 15, // minutes a day
-  delaySeconds: 3, // how long "watch anyway" stays locked; an instant button gets clicked by habit
 });
+export const ENABLED_AT_FIRST = Object.freeze(["youtube"]);
 
 /** What the settings form accepts. */
 export const SETTING_RANGES = Object.freeze({

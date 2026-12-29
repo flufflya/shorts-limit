@@ -4,15 +4,18 @@
 
 ![The warning](docs/store/warning-en.png)
 
-A daily limit for YouTube Shorts. When it is used up, a warning appears before every next short.
-Shorts are not hidden, ordinary videos are not touched, nothing leaves the browser.
+Your own daily limit for YouTube Shorts, Instagram Reels and TikTok: videos, minutes, or both, separately for each site.
+When it is used up, a warning appears before every next video. Nothing is hidden, ordinary videos are not touched,
+nothing leaves the browser.
+
+At first only YouTube is on. Click the extension's icon to choose the sites and their limits.
 
 ## Install by hand
 0. Download `shorts-limit-<version>.zip` from the Releases page and unpack it, or clone this repository.
 1. Open `opera://extensions` (Chrome: `chrome://extensions`, Edge: `edge://extensions`).
 2. Turn on Developer mode.
 3. Press "Load unpacked" and choose the unpacked folder (in a clone: `extension`).
-4. Reload YouTube tabs that were already open.
+4. Reload the tabs of these sites that were already open.
 
 It does not update itself: for a new version replace the folder and press the reload arrow on the extension's card.
 
@@ -21,19 +24,20 @@ It does not update itself: for a new version replace the folder and press the re
 - `npm test`: rules and package checks, under a second.
 - `npm run pack`: the zip for GitHub and the stores, from the last commit, into `dist/`.
 - `npm run screenshots`, `npm run icons`: redraw the pictures.
-- `npm run test:e2e`: the extension in Chromium on a stand-in for YouTube, about 10 s.
+- `npm run test:e2e`: the extension in Chromium on stand-ins for the sites, about 15 s.
 
 | Where | What |
 |---|---|
 | `extension/src/config.js` | defaults and every number of the rules |
 | `extension/src/model/limits.js` | the rules, pure functions |
 | `extension/src/worker.js` | the only writer of the stored state |
-| `extension/src/content/` | YouTube's page, the warning, the watcher |
+| `extension/src/content/` | what we know of each site's pages, the warning, the watcher |
 | `extension/popup/` | today's numbers and settings |
 
 ## Known limits
-- Each browser and profile counts separately. It does not work in the phone's YouTube app.
-- Previews that play on the home page, and a short opened as an ordinary `/watch` video, are not counted.
+- Each browser and profile counts separately. It does not work in the phone apps.
+- Counted: YouTube `/shorts`, Instagram `/reels` and `/reel`, TikTok's feeds and opened videos. Not counted: previews,
+  videos inside Instagram's main feed, stories, and a short opened as an ordinary `/watch` video.
 - Anyone can switch an extension off: this is a brake, not a lock.
 
 ## Support
